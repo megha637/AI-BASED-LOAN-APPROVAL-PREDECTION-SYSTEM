@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Loan Approval Prediction System",
+  "description": "Explainable fintech loan eligibility assessment platform with Java Spring Boot and MySQL source architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

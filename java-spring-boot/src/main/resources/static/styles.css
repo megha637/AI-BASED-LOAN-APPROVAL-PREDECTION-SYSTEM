@@ -1,0 +1,8 @@
+.bg-navy { background-color: #0B1E3D; }
+.hero-section {
+  background: linear-gradient(135deg, #071326 0%, #0B1E3D 60%, #1B3B6F 100%);
+}
+body {
+  background-color: #F6F8FB;
+  color: #0F172A;
+}
